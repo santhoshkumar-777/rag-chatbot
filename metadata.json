@@ -1,0 +1,5 @@
+{
+  "name": "RAG Chatbot",
+  "description": "An intelligent chatbot application that answers questions based on a user-provided knowledge base, leveraging a Retrieval-Augmented Generation (RAG) architecture with the Gemini API.",
+  "requestFramePermissions": []
+}
